@@ -1,5 +1,7 @@
 Intellipath Docker assignment 1
 
+Ubuntu dockerfile with apache code as below.  
+
 ```
 FROM ubuntu
 RUN apt-get update
@@ -10,4 +12,15 @@ COPY * /var/www/html/
 EXPOSE 80
 CMD ["apache2ctl", "-D","FOREGROUND"]
 ```
+Ubuntu dockerfile with nginx code as below.  
+
+```
+FROM ubuntu
+RUN apt-get update
+RUN apt-get install nginx -y
+COPY * /var/www/html/
+EXPOSE 80
+CMD ["nginx","-g","daemon off;"]
+```
+
 Website: https://github.com/hemanth22/website.git  
