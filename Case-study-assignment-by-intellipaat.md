@@ -52,3 +52,11 @@ services:
 networks:
   over-layone:
 ```
+
+Commands to execute.  
+
+`docker stack deploy website -c stackfile.yml`  
+
+`docker stack ps website`  
+
+`docker stack rm website`  
