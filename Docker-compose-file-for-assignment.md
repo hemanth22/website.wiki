@@ -46,3 +46,10 @@ services:
 networks:
   over-layone:
 ```
+
+Commands to execute
+-------------------
+
+`docker-compose up -d`  
+
+`docker-compose down`  
