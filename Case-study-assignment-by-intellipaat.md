@@ -25,9 +25,9 @@ services:
       restart_policy:
         condition: on-failure
         max_attempts: 3
-        placement:
-          constraints:
-            - node.role == manager
+      placement:
+        constraints:
+          - node.role == manager
   apache:
     image: docker.pkg.github.com/hemanth22/website/webpage:2.1
     volumes:
@@ -46,9 +46,9 @@ services:
       restart_policy:
         condition: on-failure
         max_attempts: 3
-        placement:
-          constraints:
-            - node.role == manager
+      placement:
+        constraints:
+          - node.role == manager
 networks:
   over-layone:
 ```
