@@ -8,7 +8,7 @@ RUN apt-get update
 RUN apt-get install -y apache2
 RUN apt-get install -y apache2-utils
 RUN apt-get clean
-COPY * /var/www/html/
+COPY . /var/www/html/
 EXPOSE 80
 CMD ["apache2ctl", "-D","FOREGROUND"]
 ```
@@ -18,7 +18,7 @@ Ubuntu dockerfile with nginx code as below.
 FROM ubuntu
 RUN apt-get update
 RUN apt-get install nginx -y
-COPY * /var/www/html/
+COPY . /var/www/html/
 EXPOSE 80
 CMD ["nginx","-g","daemon off;"]
 ```
